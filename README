@@ -1,0 +1,12 @@
+Some sage functions to compute the asymptotic exponents or the cost
+estimate of the LCE solvers decribed in the paper
+  Solving the Linear Code Equivalence Problem from Single Codeword Matching
+by
+  Magali Bardet, Charles Brion, Ayoub Otmani, Mohamed Saeed and Nicolas Sendrier
+
+Three files are included: 
+ * asymptotic_analysis.sage
+ * less_attack_estimate.sage
+ * script_exponents.sage
+
+See the comments inside the files for running those functions.
